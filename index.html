@@ -1170,6 +1170,17 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
       (function () {
         "use strict";
 
+        // Track product page view
+window.ttq.track("ViewContent", {
+    contents: [
+        {
+            content_id: "projector-360-01",
+            content_type: "product",
+            content_name: "بروجكتور إضاءة ليلية 360 درجة"
+        }
+    ]
+});
+
         let isClickLocked = false;
 
         // دالة واحدة مسؤولة عن بناء رابط واتساب باستخدام المتغير المركزي فقط
